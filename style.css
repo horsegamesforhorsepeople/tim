@@ -1,0 +1,20 @@
+#main {
+    display: flex;
+    flex-direction: row;
+}
+
+#left {
+    width: 50%;
+}
+
+#image-field {
+    width: 50%;
+}
+
+.annotation-window {
+    width: 500px;
+}
+
+.annotation-window img {
+    width: 400px;
+}
