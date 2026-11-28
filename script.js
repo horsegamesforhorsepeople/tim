@@ -161,7 +161,7 @@ openTextButton.onchange = function(event) {
 
         textobj.text = [];
 
-        textobj.loadText(target.result);
+        textobj.loadText(target.result.replaceAll("\r\n", "\n"));
         textobj.updateView();
     }
 }
